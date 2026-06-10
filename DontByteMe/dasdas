@@ -1,0 +1,356 @@
+[1mdiff --git a/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Boodschappen.API.Contracts.csproj.nuget.dgspec.json b/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Boodschappen.API.Contracts.csproj.nuget.dgspec.json[m
+[1mindex 5e17854..ba678a6 100644[m
+[1m--- a/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Boodschappen.API.Contracts.csproj.nuget.dgspec.json[m
+[1m+++ b/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Boodschappen.API.Contracts.csproj.nuget.dgspec.json[m
+[36m@@ -1,23 +1,23 @@[m
+ {[m
+   "format": 1,[m
+   "restore": {[m
+[31m-    "C:\\Users\\Artem\\Desktop\\proj 2\\proj2\\Boodschappen\\BoodschappenBackend\\Boodschappen.API.Contracts\\Boodschappen.API.Contracts.csproj": {}[m
+[32m+[m[32m    "C:\\Users\\ODehl\\Documents\\hogent\\jaar2\\semester1\\ProjectWerk\\reposNEW\\DontByteMe\\Boodschappen\\BoodschappenBackend\\Boodschappen.API.Contracts\\Boodschappen.API.Contracts.csproj": {}[m
+   },[m
+   "projects": {[m
+[31m-    "C:\\Users\\Artem\\Desktop\\proj 2\\proj2\\Boodschappen\\BoodschappenBackend\\Boodschappen.API.Contracts\\Boodschappen.API.Contracts.csproj": {[m
+[32m+[m[32m    "C:\\Users\\ODehl\\Documents\\hogent\\jaar2\\semester1\\ProjectWerk\\reposNEW\\DontByteMe\\Boodschappen\\BoodschappenBackend\\Boodschappen.API.Contracts\\Boodschappen.API.Contracts.csproj": {[m
+       "version": "1.0.0",[m
+       "restore": {[m
+[31m-        "projectUniqueName": "C:\\Users\\Artem\\Desktop\\proj 2\\proj2\\Boodschappen\\BoodschappenBackend\\Boodschappen.API.Contracts\\Boodschappen.API.Contracts.csproj",[m
+[32m+[m[32m        "projectUniqueName": "C:\\Users\\ODehl\\Documents\\hogent\\jaar2\\semester1\\ProjectWerk\\reposNEW\\DontByteMe\\Boodschappen\\BoodschappenBackend\\Boodschappen.API.Contracts\\Boodschappen.API.Contracts.csproj",[m
+         "projectName": "Boodschappen.API.Contracts",[m
+[31m-        "projectPath": "C:\\Users\\Artem\\Desktop\\proj 2\\proj2\\Boodschappen\\BoodschappenBackend\\Boodschappen.API.Contracts\\Boodschappen.API.Contracts.csproj",[m
+[31m-        "packagesPath": "C:\\Users\\Artem\\.nuget\\packages\\",[m
+[31m-        "outputPath": "C:\\Users\\Artem\\Desktop\\proj 2\\proj2\\Boodschappen\\BoodschappenBackend\\Boodschappen.API.Contracts\\obj\\",[m
+[32m+[m[32m        "projectPath": "C:\\Users\\ODehl\\Documents\\hogent\\jaar2\\semester1\\ProjectWerk\\reposNEW\\DontByteMe\\Boodschappen\\BoodschappenBackend\\Boodschappen.API.Contracts\\Boodschappen.API.Contracts.csproj",[m
+[32m+[m[32m        "packagesPath": "C:\\Users\\ODehl\\.nuget\\packages\\",[m
+[32m+[m[32m        "outputPath": "C:\\Users\\ODehl\\Documents\\hogent\\jaar2\\semester1\\ProjectWerk\\reposNEW\\DontByteMe\\Boodschappen\\BoodschappenBackend\\Boodschappen.API.Contracts\\obj\\",[m
+         "projectStyle": "PackageReference",[m
+         "fallbackFolders": [[m
+           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"[m
+         ],[m
+         "configFilePaths": [[m
+[31m-          "C:\\Users\\Artem\\AppData\\Roaming\\NuGet\\NuGet.Config",[m
+[32m+[m[32m          "C:\\Users\\ODehl\\AppData\\Roaming\\NuGet\\NuGet.Config",[m
+           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",[m
+           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"[m
+         ],[m
+[36m@@ -26,7 +26,6 @@[m
+         ],[m
+         "sources": {[m
+           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},[m
+[31m-          "C:\\Program Files\\dotnet\\library-packs": {},[m
+           "https://api.nuget.org/v3/index.json": {}[m
+         },[m
+         "frameworks": {[m
+[36m@@ -45,7 +44,7 @@[m
+           "auditLevel": "low",[m
+           "auditMode": "direct"[m
+         },[m
+[31m-        "SdkAnalysisLevel": "9.0.300"[m
+[32m+[m[32m        "SdkAnalysisLevel": "10.0.100"[m
+       },[m
+       "frameworks": {[m
+         "net9.0": {[m
+[36m@@ -61,12 +60,26 @@[m
+           ],[m
+           "assetTargetFallback": true,[m
+           "warn": true,[m
+[32m+[m[32m          "downloadDependencies": [[m
+[32m+[m[32m            {[m
+[32m+[m[32m              "name": "Microsoft.AspNetCore.App.Ref",[m
+[32m+[m[32m              "version": "[9.0.11, 9.0.11]"[m
+[32m+[m[32m            },[m
+[32m+[m[32m            {[m
+[32m+[m[32m              "name": "Microsoft.NETCore.App.Ref",[m
+[32m+[m[32m              "version": "[9.0.11, 9.0.11]"[m
+[32m+[m[32m            },[m
+[32m+[m[32m            {[m
+[32m+[m[32m              "name": "Microsoft.WindowsDesktop.App.Ref",[m
+[32m+[m[32m              "version": "[9.0.11, 9.0.11]"[m
+[32m+[m[32m            }[m
+[32m+[m[32m          ],[m
+           "frameworkReferences": {[m
+             "Microsoft.NETCore.App": {[m
+               "privateAssets": "all"[m
+             }[m
+           },[m
+[31m-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"[m
+[32m+[m[32m          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"[m
+         }[m
+       }[m
+     }[m
+[1mdiff --git a/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Boodschappen.API.Contracts.csproj.nuget.g.props b/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Boodschappen.API.Contracts.csproj.nuget.g.props[m
+[1mindex 914311c..5577bff 100644[m
+[1m--- a/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Boodschappen.API.Contracts.csproj.nuget.g.props[m
+[1m+++ b/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Boodschappen.API.Contracts.csproj.nuget.g.props[m
+[36m@@ -5,12 +5,12 @@[m
+     <RestoreTool Condition=" '$(RestoreTool)' == '' ">NuGet</RestoreTool>[m
+     <ProjectAssetsFile Condition=" '$(ProjectAssetsFile)' == '' ">$(MSBuildThisFileDirectory)project.assets.json</ProjectAssetsFile>[m
+     <NuGetPackageRoot Condition=" '$(NuGetPackageRoot)' == '' ">$(UserProfile)\.nuget\packages\</NuGetPackageRoot>[m
+[31m-    <NuGetPackageFolders Condition=" '$(NuGetPackageFolders)' == '' ">C:\Users\Artem\.nuget\packages\;C:\Program Files (x86)\Microsoft Visual Studio\Shared\NuGetPackages</NuGetPackageFolders>[m
+[32m+[m[32m    <NuGetPackageFolders Condition=" '$(NuGetPackageFolders)' == '' ">C:\Users\ODehl\.nuget\packages\;C:\Program Files (x86)\Microsoft Visual Studio\Shared\NuGetPackages</NuGetPackageFolders>[m
+     <NuGetProjectStyle Condition=" '$(NuGetProjectStyle)' == '' ">PackageReference</NuGetProjectStyle>[m
+[31m-    <NuGetToolVersion Condition=" '$(NuGetToolVersion)' == '' ">6.14.1</NuGetToolVersion>[m
+[32m+[m[32m    <NuGetToolVersion Condition=" '$(NuGetToolVersion)' == '' ">7.0.0</NuGetToolVersion>[m
+   </PropertyGroup>[m
+   <ItemGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">[m
+[31m-    <SourceRoot Include="C:\Users\Artem\.nuget\packages\" />[m
+[32m+[m[32m    <SourceRoot Include="C:\Users\ODehl\.nuget\packages\" />[m
+     <SourceRoot Include="C:\Program Files (x86)\Microsoft Visual Studio\Shared\NuGetPackages\" />[m
+   </ItemGroup>[m
+ </Project>[m
+\ No newline at end of file[m
+[1mdiff --git a/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.AssemblyInfo.cs b/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.AssemblyInfo.cs[m
+[1mindex 3d9ce77..bd878cc 100644[m
+[1m--- a/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.AssemblyInfo.cs[m
+[1m+++ b/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.AssemblyInfo.cs[m
+[36m@@ -1,7 +1,6 @@[m
+ //------------------------------------------------------------------------------[m
+ // <auto-generated>[m
+ //     This code was generated by a tool.[m
+[31m-//     Runtime Version:4.0.30319.42000[m
+ //[m
+ //     Changes to this file may cause incorrect behavior and will be lost if[m
+ //     the code is regenerated.[m
+[36m@@ -14,7 +13,7 @@[m [musing System.Reflection;[m
+ [assembly: System.Reflection.AssemblyCompanyAttribute("Boodschappen.API.Contracts")][m
+ [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")][m
+ [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")][m
+[31m-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9071399e5ca0ff7df6e15b8ae5632294354d5de9")][m
+[32m+[m[32m[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2ff6673d0eb694d23f0cca9b174713406c3d4ec8")][m
+ [assembly: System.Reflection.AssemblyProductAttribute("Boodschappen.API.Contracts")][m
+ [assembly: System.Reflection.AssemblyTitleAttribute("Boodschappen.API.Contracts")][m
+ [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")][m
+[1mdiff --git a/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.AssemblyInfoInputs.cache b/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.AssemblyInfoInputs.cache[m
+[1mindex c598969..85f3630 100644[m
+[1m--- a/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.AssemblyInfoInputs.cache[m
+[1m+++ b/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.AssemblyInfoInputs.cache[m
+[36m@@ -1 +1 @@[m
+[31m-ca0d4c8eb9dd7239e7b9f9dc60ab0c2172413fa5ab86eade699f9a67819b8bf5[m
+[32m+[m[32m0b52a4f6bdeaf3dbea7d72d14a4eabdfb5b121b7ffe20d1dc609df169c99578e[m
+[1mdiff --git a/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.GeneratedMSBuildEditorConfig.editorconfig b/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.GeneratedMSBuildEditorConfig.editorconfig[m
+[1mindex 9db2754..39fee2e 100644[m
+[1m--- a/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.GeneratedMSBuildEditorConfig.editorconfig[m
+[1m+++ b/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.GeneratedMSBuildEditorConfig.editorconfig[m
+[36m@@ -1,5 +1,7 @@[m
+ is_global = true[m
+ build_property.TargetFramework = net9.0[m
+[32m+[m[32mbuild_property.TargetFrameworkIdentifier = .NETCoreApp[m
+[32m+[m[32mbuild_property.TargetFrameworkVersion = v9.0[m
+ build_property.TargetPlatformMinVersion = [m
+ build_property.UsingMicrosoftNETSdkWeb = [m
+ build_property.ProjectTypeGuids = [m
+[36m@@ -8,7 +10,7 @@[m [mbuild_property.PlatformNeutralAssembly =[m
+ build_property.EnforceExtendedAnalyzerRules = [m
+ build_property._SupportedPlatformList = Linux,macOS,Windows[m
+ build_property.RootNamespace = Boodschappen.API.Contracts[m
+[31m-build_property.ProjectDir = C:\Users\Artem\Desktop\proj 2\proj2\Boodschappen\BoodschappenBackend\Boodschappen.API.Contracts\[m
+[32m+[m[32mbuild_property.ProjectDir = C:\Users\ODehl\Documents\hogent\jaar2\semester1\ProjectWerk\reposNEW\DontByteMe\Boodschappen\BoodschappenBackend\Boodschappen.API.Contracts\[m
+ build_property.EnableComHosting = [m
+ build_property.EnableGeneratedComInterfaceComImportInterop = [m
+ build_property.EffectiveAnalysisLevelStyle = 9.0[m
+[1mdiff --git a/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.GlobalUsings.g.cs b/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.GlobalUsings.g.cs[m
+[1mindex 8578f3d..d12bcbc 100644[m
+[1m--- a/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.GlobalUsings.g.cs[m
+[1m+++ b/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.GlobalUsings.g.cs[m
+[36m@@ -1,8 +1,8 @@[m
+ // <auto-generated/>[m
+[31m-global using global::System;[m
+[31m-global using global::System.Collections.Generic;[m
+[31m-global using global::System.IO;[m
+[31m-global using global::System.Linq;[m
+[31m-global using global::System.Net.Http;[m
+[31m-global using global::System.Threading;[m
+[31m-global using global::System.Threading.Tasks;[m
+[32m+[m[32mglobal using System;[m
+[32m+[m[32mglobal using System.Collections.Generic;[m
+[32m+[m[32mglobal using System.IO;[m
+[32m+[m[32mglobal using System.Linq;[m
+[32m+[m[32mglobal using System.Net.Http;[m
+[32m+[m[32mglobal using System.Threading;[m
+[32m+[m[32mglobal using System.Threading.Tasks;[m
+[1mdiff --git a/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.assets.cache b/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.assets.cache[m
+[1mindex 5855bcb..31775af 100644[m
+Binary files a/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.assets.cache and b/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/Debug/net9.0/Boodschappen.API.Contracts.assets.cache differ
+[1mdiff --git a/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/project.assets.json b/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/project.assets.json[m
+[1mindex 6f655d6..c88adf0 100644[m
+[1m--- a/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/project.assets.json[m
+[1m+++ b/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/project.assets.json[m
+[36m@@ -8,23 +8,23 @@[m
+     "net9.0": [][m
+   },[m
+   "packageFolders": {[m
+[31m-    "C:\\Users\\Artem\\.nuget\\packages\\": {},[m
+[32m+[m[32m    "C:\\Users\\ODehl\\.nuget\\packages\\": {},[m
+     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}[m
+   },[m
+   "project": {[m
+     "version": "1.0.0",[m
+     "restore": {[m
+[31m-      "projectUniqueName": "C:\\Users\\Artem\\Desktop\\proj 2\\proj2\\Boodschappen\\BoodschappenBackend\\Boodschappen.API.Contracts\\Boodschappen.API.Contracts.csproj",[m
+[32m+[m[32m      "projectUniqueName": "C:\\Users\\ODehl\\Documents\\hogent\\jaar2\\semester1\\ProjectWerk\\reposNEW\\DontByteMe\\Boodschappen\\BoodschappenBackend\\Boodschappen.API.Contracts\\Boodschappen.API.Contracts.csproj",[m
+       "projectName": "Boodschappen.API.Contracts",[m
+[31m-      "projectPath": "C:\\Users\\Artem\\Desktop\\proj 2\\proj2\\Boodschappen\\BoodschappenBackend\\Boodschappen.API.Contracts\\Boodschappen.API.Contracts.csproj",[m
+[31m-      "packagesPath": "C:\\Users\\Artem\\.nuget\\packages\\",[m
+[31m-      "outputPath": "C:\\Users\\Artem\\Desktop\\proj 2\\proj2\\Boodschappen\\BoodschappenBackend\\Boodschappen.API.Contracts\\obj\\",[m
+[32m+[m[32m      "projectPath": "C:\\Users\\ODehl\\Documents\\hogent\\jaar2\\semester1\\ProjectWerk\\reposNEW\\DontByteMe\\Boodschappen\\BoodschappenBackend\\Boodschappen.API.Contracts\\Boodschappen.API.Contracts.csproj",[m
+[32m+[m[32m      "packagesPath": "C:\\Users\\ODehl\\.nuget\\packages\\",[m
+[32m+[m[32m      "outputPath": "C:\\Users\\ODehl\\Documents\\hogent\\jaar2\\semester1\\ProjectWerk\\reposNEW\\DontByteMe\\Boodschappen\\BoodschappenBackend\\Boodschappen.API.Contracts\\obj\\",[m
+       "projectStyle": "PackageReference",[m
+       "fallbackFolders": [[m
+         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"[m
+       ],[m
+       "configFilePaths": [[m
+[31m-        "C:\\Users\\Artem\\AppData\\Roaming\\NuGet\\NuGet.Config",[m
+[32m+[m[32m        "C:\\Users\\ODehl\\AppData\\Roaming\\NuGet\\NuGet.Config",[m
+         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",[m
+         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"[m
+       ],[m
+[36m@@ -33,7 +33,6 @@[m
+       ],[m
+       "sources": {[m
+         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},[m
+[31m-        "C:\\Program Files\\dotnet\\library-packs": {},[m
+         "https://api.nuget.org/v3/index.json": {}[m
+       },[m
+       "frameworks": {[m
+[36m@@ -52,7 +51,7 @@[m
+         "auditLevel": "low",[m
+         "auditMode": "direct"[m
+       },[m
+[31m-      "SdkAnalysisLevel": "9.0.300"[m
+[32m+[m[32m      "SdkAnalysisLevel": "10.0.100"[m
+     },[m
+     "frameworks": {[m
+       "net9.0": {[m
+[36m@@ -68,12 +67,26 @@[m
+         ],[m
+         "assetTargetFallback": true,[m
+         "warn": true,[m
+[32m+[m[32m        "downloadDependencies": [[m
+[32m+[m[32m          {[m
+[32m+[m[32m            "name": "Microsoft.AspNetCore.App.Ref",[m
+[32m+[m[32m            "version": "[9.0.11, 9.0.11]"[m
+[32m+[m[32m          },[m
+[32m+[m[32m          {[m
+[32m+[m[32m            "name": "Microsoft.NETCore.App.Ref",[m
+[32m+[m[32m            "version": "[9.0.11, 9.0.11]"[m
+[32m+[m[32m          },[m
+[32m+[m[32m          {[m
+[32m+[m[32m            "name": "Microsoft.WindowsDesktop.App.Ref",[m
+[32m+[m[32m            "version": "[9.0.11, 9.0.11]"[m
+[32m+[m[32m          }[m
+[32m+[m[32m        ],[m
+         "frameworkReferences": {[m
+           "Microsoft.NETCore.App": {[m
+             "privateAssets": "all"[m
+           }[m
+         },[m
+[31m-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"[m
+[32m+[m[32m        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"[m
+       }[m
+     }[m
+   }[m
+[1mdiff --git a/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/project.nuget.cache b/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/project.nuget.cache[m
+[1mindex 7ed9bd7..aa7890e 100644[m
+[1m--- a/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/project.nuget.cache[m
+[1m+++ b/Boodschappen/BoodschappenBackend/Boodschappen.API.Contracts/obj/project.nuget.cache[m
+[36m@@ -1,8 +1,12 @@[m
+ {[m
+   "version": 2,[m
+[31m-  "dgSpecHash": "2wbX/qgrVw8=",[m
+[32m+[m[32m  "dgSpecHash": "EnIjUXMw5gg=",[m
+   "success": true,[m
+[31m-  "projectFilePath": "C:\\Users\\Artem\\Desktop\\proj 2\\proj2\\Boodschappen\\BoodschappenBackend\\Boodschappen.API.Contracts\\Boodschappen.API.Contracts.csproj",[m
+[31m-  "expectedPackageFiles": [],[m
+[32m+[m[32m  "projectFilePath": "C:\\Users\\ODehl\\Documents\\hogent\\jaar2\\semester1\\ProjectWerk\\reposNEW\\DontByteMe\\Boodschappen\\BoodschappenBackend\\Boodschappen.API.Contracts\\Boodschappen.API.Contracts.csproj",[m
+[32m+[m[32m  "expectedPackageFiles": [[m
+[32m+[m[32m    "C:\\Users\\ODehl\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.11\\microsoft.netcore.app.ref.9.0.11.nupkg.sha512",[m
+[32m+[m[32m    "C:\\Users\\ODehl\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.11\\microsoft.windowsdesktop.app.ref.9.0.11.nupkg.sha512",[m
+[32m+[m[32m    "C:\\Users\\ODehl\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.11\\microsoft.aspnetcore.app.ref.9.0.11.nupkg.sha512"[m
+[32m+[m[32m  ],[m
+   "logs": [][m
+ }[m
+\ No newline at end of file[m
+[1mdiff --git a/Boodschappen/BoodschappenBackend/Boodschappen.API/obj/Boodschappen.API.csproj.nuget.dgspec.json b/Boodschappen/BoodschappenBackend/Boodschappen.API/obj/Boodschappen.API.csproj.nuget.dgspec.json[m
+[1mindex 867e837..0300ccd 100644[m
+[1m--- a/Boodschappen/BoodschappenBackend/Boodschappen.API/obj/Boodschappen.API.csproj.nuget.dgspec.json[m
+[1m+++ b/Boodschappen/BoodschappenBackend/Boodschappen.API/obj/Boodschappen.API.csproj.nuget.dgspec.json[m
+[36m@@ -1,23 +1,23 @@[m
+ {[m
+   "format": 1,[m
+   "restore": {[m
+[31m-    "C:\\Users\\Artem\\Desktop\\proj 2\\proj2\\Boodschappen\\BoodschappenBackend\\Boodschappen.API\\Boodschappen.API.csproj": {}[m
+[32m+[m[32m    "C:\\Users\\ODehl\\Documents\\hogent\\jaar2\\semester1\\ProjectWerk\\reposNEW\\DontByteMe\\Boodschappen\\BoodschappenBackend\\Boodschappen.API\\Boodschappen.API.csproj": {}[m
+   },[m
+   "projects": {[m
+[31m-    "C:\\Users\\Artem\\Desktop\\proj 2\\proj2\\Boodschappen\\BoodschappenBackend\\Boodschappen.API\\Boodschappen.API.csproj": {[m
+[32m+[m[32m    "C:\\Users\\ODehl\\Documents\\hogent\\jaar2\\semester1\\ProjectWerk\\reposNEW\\DontByteMe\\Boodschappen\\BoodschappenBackend\\Boodschappen.API\\Boodschappen.API.csproj": {[m
+       "version": "1.0.0",[m
+       "restore": {[m
+[31m-        "projectUniqueName": "C:\\Users\\Artem\\Desktop\\proj 2\\proj2\\Boodschappen\\BoodschappenBackend\\Boodschappen.API\\Boodschappen.API.csproj",[m
+[32m+[m[32m        "projectUniqueName": "C:\\Users\\ODehl\\Documents\\hogent\\jaar2\\semester1\\ProjectWerk\\reposNEW\\DontByteMe\\Boodschappen\\BoodschappenBackend\\Boodschappen.API\\Boodschappen.API.csproj",[m
+         "projectName": "Boodschappen.API",[m
+[31m-        "projectPath": "C:\\Users\\Artem\\Desktop\\proj 2\\proj2\\Boodschappen\\BoodschappenBackend\\Boodschappen.API\\Boodschappen.API.csproj",[m
+[31m-        "packagesPath": "C:\\Users\\Artem\\.nuget\\packages\\",[m
+[31m-        "outputPath": "C:\\Users\\Artem\\Desktop\\proj 2\\proj2\\Boodschappen\\BoodschappenBackend\\Boodschappen.API\\obj\\",[m
+[32m+[m[32m        "projectPath": "C:\\Users\\ODehl\\Documents\\hogent\\jaar2\\semester1\\ProjectWerk\\reposNEW\\DontByteMe\\Boodschappen\\BoodschappenBackend\\Boodschappen.API\\Boodschappen.API.csproj",[m
+[32m+[m[32m        "packagesPath": "C:\\Users\\ODehl\\.nuget\\packages\\",[m
+[32m+[m[32m        "outputPath": "C:\\Users\\ODehl\\Documents\\hogent\\jaar2\\semester1\\ProjectWerk\\reposNEW\\DontByteMe\\Boodschappen\\BoodschappenBackend\\Boodschappen.API\\obj\\",[m
+         "projectStyle": "PackageReference",[m
+         "fallbackFolders": [[m
+           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"[m
+         ],[m
+         "configFilePaths": [[m
+[31m-          "C:\\Users\\Artem\\AppData\\Roaming\\NuGet\\NuGet.Config",[m
+[32m+[m[32m          "C:\\Users\\ODehl\\AppData\\Roaming\\NuGet\\NuGet.Config",[m
+           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",[m
+           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"[m
+         ],[m
+[36m@@ -26,7 +26,6 @@[m
+         ],[m
+         "sources": {[m
+           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},[m
+[31m-          "C:\\Program Files\\dotnet\\library-packs": {},[m
+           "https://api.nuget.org/v3/index.json": {}[m
+         },[m
+         "frameworks": {[m
+[36m@@ -45,7 +44,7 @@[m
+           "auditLevel": "low",[m
+           "auditMode": "direct"[m
+         },[m
+[31m-        "SdkAnalysisLevel": "9.0.300"[m
+[32m+[m[32m        "SdkAnalysisLevel": "10.0.100"[m
+       },[m
+       "frameworks": {[m
+         "net9.0": {[m
+[36m@@ -67,6 +66,24 @@[m
+           ],[m
+           "assetTargetFallback": true,[m
+           "warn": true,[m
+[32m+[m[32m          "downloadDependencies": [[m
+[32m+[m[32m            {[m
+[32m+[m[32m              "name": "Microsoft.AspNetCore.App.Ref",[m
+[32m+[m[32m              "version": "[9.0.11, 9.0.11]"[m
+[32m+[m[32m            },[m
+[32m+[m[32m            {[m
+[32m+[m[32m              "name": "Microsoft.NETCore.App.Host.win-x64",[m
+[32m+[m[32m              "version": "[9.0.11, 9.0.11]"[m
+[32m+[m[32m            },[m
+[32m+[m[32m            {[m
+[32m+[m[32m              "name": "Microsoft.NETCore.App.Ref",[m
+[32m+[m[32m              "version": "[9.0.11, 9.0.11]"[m
+[32m+[m[32m            },[m
+[32m+[m[32m            {[m
+[32m+[m[32m              "name": "Microsoft.WindowsDesktop.App.Ref",[m
+[32m+[m[32m              "version": "[9.0.11, 9.0.11]"[m
+[32m+[m[32m            }[m
+[32m+[m[32m          ],[m
+           "frameworkReferences": {[m
+             "Microsoft.AspNetCore.App": {[m
+               "privateAssets": "none"[m
+[36m@@ -75,7 +92,7 @@[m
+               "privateAssets": "all"[m
+             }[m
+           },[m
+[31m-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"[m
+[32m+[m[32m          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/Po

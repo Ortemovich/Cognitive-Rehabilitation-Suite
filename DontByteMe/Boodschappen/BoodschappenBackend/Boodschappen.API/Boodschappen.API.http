@@ -1,0 +1,6 @@
+@Boodschappen.API_HostAddress = http://localhost:5282
+
+GET {{Boodschappen.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

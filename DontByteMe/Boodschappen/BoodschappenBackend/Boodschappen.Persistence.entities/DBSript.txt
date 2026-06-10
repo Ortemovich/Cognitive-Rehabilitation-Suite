@@ -1,0 +1,66 @@
+CREATE TABLE Player (
+                        player_id INT PRIMARY KEY AUTO_INCREMENT,
+                        name      VARCHAR(100)
+);
+
+CREATE TABLE Category (
+                          category_id INT PRIMARY KEY AUTO_INCREMENT,
+                          name        VARCHAR(100)
+);
+
+CREATE TABLE Product (
+                         product_id  INT PRIMARY KEY AUTO_INCREMENT,
+                         name        VARCHAR(100),
+                         price       DECIMAL(10, 2),
+                         category_id INT,
+                         FOREIGN KEY (category_id) REFERENCES Category(category_id)
+);
+
+CREATE TABLE ShoppingCart (
+                              cart_id    INT PRIMARY KEY AUTO_INCREMENT,
+                              player_id  INT,
+                              total_price INT,
+                              FOREIGN KEY (player_id) REFERENCES Player(player_id)
+);
+
+CREATE TABLE CartProduct (
+                             cart_id    INT,
+                             product_id INT,
+                             quantity   INT,
+                             PRIMARY KEY (cart_id, product_id),
+                             FOREIGN KEY (cart_id) REFERENCES ShoppingCart(cart_id),
+                             FOREIGN KEY (product_id) REFERENCES Product(product_id)
+);
+
+CREATE TABLE Payment (
+                         payment_id INT PRIMARY KEY AUTO_INCREMENT,
+                         cart_id    INT,
+                         FOREIGN KEY (cart_id) REFERENCES ShoppingCart(cart_id)
+);
+
+CREATE TABLE ShoppingList (
+                              list_id   INT PRIMARY KEY AUTO_INCREMENT,
+                              player_id INT,
+                              FOREIGN KEY (player_id) REFERENCES Player(player_id)
+);
+
+CREATE TABLE ShoppingListProduct (
+                                     list_id    INT,
+                                     product_id INT,
+                                     quantity   INT,
+                                     PRIMARY KEY (list_id, product_id),
+                                     FOREIGN KEY (list_id) REFERENCES ShoppingList(list_id),
+                                     FOREIGN KEY (product_id) REFERENCES Product(product_id)
+);
+
+CREATE TABLE Score (
+    ScoreId                    INT PRIMARY KEY AUTO_INCREMENT,
+    PlayerId                   INT,
+    IncorrectCheckoutAttempts INT DEFAULT 0,
+    CheckListAmount           INT,
+    IncorrectPaymentAttempts  INT DEFAULT 0,
+    DurationInSeconds         INT,
+    Difficulty                VARCHAR(50),
+    PlayDate                  DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (PlayerId) REFERENCES Player(player_id)
+);

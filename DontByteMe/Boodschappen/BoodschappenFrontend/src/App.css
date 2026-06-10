@@ -1,0 +1,107 @@
+/* ---  BOODSCHAPPENLIJST STYLING --- */
+
+/* De lijst-container  */
+.shopping-list-modal {
+    /* Positie op scherm */
+    position: fixed;
+    top: 110px;
+    
+    right: 20px;
+
+    width: 300px;
+
+    /* Interne ruimte */
+    padding: 15px 15px 15px 20px;
+
+    /* Papier look */
+    background-color: #fffff0;
+    /* Crème/geel */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+
+    pointer-events: auto;
+    font-family: 'Courier New', Courier, monospace;
+    z-index: 10;
+}
+
+/* Kop en Footer */
+.shopping-list-modal h3 {
+    margin-top: 0;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    font-size: 1.2em;
+}
+
+.list-footer {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #ddd;
+    text-align: right;
+    font-size: 0.9em;
+}
+
+
+/* ---  STYLING VOOR LIJST ITEMS --- */
+
+.shopping-list-modal ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+    max-height: 900px;
+}
+
+.shopping-list-modal li {
+    padding: 8px 0 8px 5px;
+    font-size: 16px;
+    color: #333;
+
+    /* Horizontale lijntjes */
+    border-bottom: 1px dashed #4287f5;
+    /* Blauwe stippellijn */
+}
+
+/* Verberg lijntje onder het laatste item */
+.shopping-list-modal li:last-child {
+    border-bottom: none;
+}
+
+
+/* --- STYLING VOOR HINT 'L Boodschappenlijst' --- */
+
+/* Hint container, linksboven */
+.list-icon-info {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+
+    /* Uiterlijk */
+    padding: 10px 15px;
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1em;
+
+    /* Layout */
+    display: flex;
+    align-items: center;
+
+    pointer-events: none;
+    z-index: 11;
+}
+
+/* Stijl voor de letter 'L'  */
+.list-icon-info .key-hint {
+    display: inline-block;
+    padding: 2px 6px;
+    margin-right: 8px;
+
+    /* Toets-look */
+    background-color: white;
+    color: #333;
+    border-radius: 3px;
+    border: 1px solid #ccc;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+    font-family: monospace;
+}

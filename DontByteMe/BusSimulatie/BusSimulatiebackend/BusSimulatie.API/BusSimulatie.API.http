@@ -1,0 +1,6 @@
+@BusSimulatie.API_HostAddress = http://localhost:5144
+
+GET {{BusSimulatie.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

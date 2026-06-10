@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Boodschappen.API.Contracts\Boodschappen.API.Contracts.csproj" />
+    <ProjectReference Include="..\Boodschappen.Domain.Model\Boodschappen.Domain.Model.csproj" />
+    <ProjectReference Include="..\Boodschappen.Persistence\Boodschappen.Persistence.csproj" />
+  </ItemGroup>
+
+</Project>

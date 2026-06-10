@@ -1,0 +1,17 @@
+services:
+  frontend:
+    image: spot-frontend
+    ports:
+      - "23001:80"
+    depends_on:
+      - backend
+
+  backend:
+    image: spot-backend
+    ports:
+      - "23002:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ConnectionStrings__DefaultConnection: server=host.docker.internal;port=3306;database=dontbyteme;user=DontByteme;password=DontByteme
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

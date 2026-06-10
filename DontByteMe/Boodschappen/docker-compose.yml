@@ -1,0 +1,50 @@
+
+
+volumes:
+  mysqldata:
+
+services:
+  databank:
+    container_name: databank_mysql
+    image: mysql:latest
+    restart: unless-stopped
+    ports: [3307:3306]
+    volumes:
+      - mysqldata:/var/lib/mysql
+      - ./Databank/init:/docker-entrypoint-initdb.d
+    environment:
+      MYSQL_DATABASE: boodschappen
+      MYSQL_USER: boodschappen
+      MYSQL_PASSWORD: boodschappenpass
+      MYSQL_ROOT_PASSWORD: boodschappenroot
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost -u root -p$MYSQL_ROOT_PASSWORD || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+  backend:
+    build:
+      context: ./BoodschappenBackend
+      dockerfile: Boodschappen.API/Dockerfile
+    container_name: backend
+    restart: unless-stopped
+    environment:
+      ConnectionStrings__boodschappenMySQL: "server=databank;port=3306;database=boodschappen;user=boodschappen;password=boodschappenpass"
+    ports: [5282:8080]
+    depends_on:
+      databank:
+        condition: service_healthy
+  frontend:
+    container_name: frontend
+    build: 
+      context: ./BoodschappenFrontend
+      dockerfile: Dockerfile
+    ports: [5173:80]
+    environment:
+      - VITE_API_BASE_URL=http://localhost:5282
+    depends_on:
+      backend:
+        condition: service_started
+    
+

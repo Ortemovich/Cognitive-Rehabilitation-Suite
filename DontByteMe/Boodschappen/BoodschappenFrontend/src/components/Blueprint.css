@@ -1,0 +1,161 @@
+/* src/components/Blueprint.css */
+
+.blueprint-container {
+    /* De positionering is nu in de JSX geregeld (overlayWrapperStyle) */
+    border: 3px solid #000;
+}
+
+.tile {
+    /* Afmetingen worden geregeld door grid-template-columns in JS */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    box-sizing: border-box;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* -------------------- Kleurdefinities (Tegels) -------------------- */
+.wall {
+    background-color: #333;
+    /* Muur (Donker Grijs) */
+}
+
+.floor {
+    background-color: #ccc;
+    /* Gangpad (Licht Grijs) */
+}
+
+.shelf-f {
+    background-color: #e74c3c;
+    /* Fruit (Rood) */
+}
+
+.shelf-d {
+    background-color: #cdd322;
+    /* Zuivel (Geel) */
+}
+
+.shelf-w {
+    background-color: #8e44ad;
+    /* Drank (Paars) */
+}
+
+.shelf-c {
+    background-color: #00cec9; 
+    /* Care / Verzorging (Cyaan/Lichtblauw) */
+}
+
+.shelf-m {
+    background-color: #ea64b4; 
+    /* Vlees (roze) */
+}
+
+.shelf-v {
+    background-color: #11cc49; 
+    /* Groente (groen) */
+}
+
+
+
+/* -------------------- Legenda Stijlen -------------------- */
+.blueprint-legend {
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    /* Standaardtekstkleur */
+    padding: 15px;
+    border-radius: 8px;
+    border: 2px solid white;
+    font-family: sans-serif;
+    min-width: 150px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    /* Verticale centrering van blokje en tekst */
+    margin-bottom: 5px;
+}
+
+.legend-swatch {
+    /* Afmetingen van het kleurblokje */
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    border-radius: 4px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+/* ---------- Legenda Tekstkleuren (gebruikt de tile-kleuren) ---------- */
+.legend-item .shelf-f + .legend-label {
+    color: #e74c3c; /* Rood */
+    font-weight: bold;
+}
+
+.legend-item .shelf-d + .legend-label {
+    color: #cdd322; /* Geel */
+    font-weight: bold;
+}
+
+.legend-item .shelf-w + .legend-label {
+    color: #8e44ad; /* Paars */
+    font-weight: bold;
+}
+
+.legend-item .shelf-c + .legend-label {
+    color: #00cec9; /* Cyaan */
+    font-weight: bold;
+}
+
+.legend-item .shelf-m + .legend-label {
+    color: #ea64b4; /* Roze */
+    font-weight: bold;
+}
+
+.legend-item .shelf-v + .legend-label {
+    color: #11cc49; /* Groen */
+    font-weight: bold;
+}
+
+
+/* --- STYLING VOOR HINT 'M Blueprint' --- */
+
+.blueprint-icon-info {
+    position: fixed;
+    /* Positie: RECHTS, en 70px van boven om onder de lijst-hint te staan */
+    top: 70px; 
+    right: 20px; 
+
+    /* Uiterlijk (zelfde als de lijst-hint) */
+    padding: 10px 15px;
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1em;
+
+    /* Layout */
+    display: flex;
+    align-items: center;
+
+    pointer-events: none;
+    z-index: 11; 
+}
+
+/* Stijl voor de letter 'M' (de 'toets'-look) */
+.blueprint-icon-info .key-hint {
+    display: inline-block;
+    padding: 2px 6px;
+    margin-right: 8px;
+
+    /* Toets-look */
+    background-color: white;
+    color: #333;
+    border-radius: 3px;
+    border: 1px solid #ccc;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+    font-family: monospace;
+}
